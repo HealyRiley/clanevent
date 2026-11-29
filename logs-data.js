@@ -88,6 +88,9 @@
         item('Masori chaps', 'Masori_chaps.png?44891'),
         item("Elidinis' ward", 'Elidinis%27_ward.png?a2353'),
       ] },
+      { heading: 'The Fractured Archive', items: [
+        item('Rondache', 'Rondache.png?95aba'),
+      ] },
     ] },
     34: { name: 'Raid Weapons', groups: [
       { heading: 'Chambers of Xeric', items: [
@@ -105,6 +108,11 @@
       { heading: 'Tombs of Amascut', items: [
         item("Osmumten's fang", 'Osmumten%27s_fang.png?8bfab'),
         item("Tumeken's shadow", 'Tumeken%27s_shadow.png?3169b'),
+      ] },
+      { heading: 'The Fractured Archive', items: [
+        item('Obligator', 'Obligator.png?0e8cf'),
+        item('Ascension crossbows', 'Ascension_crossbows.png?566b2'),
+        item("Zorya's tome", 'Zorya%27s_tome.png?95aba'),
       ] },
     ] },
     // Boss pictures are large renders rather than pixel icons
