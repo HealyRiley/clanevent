@@ -43,6 +43,7 @@
       item('Seers ring', 'Seers_ring.png?4b960'),
     ] }] },
     15: { name: 'Zenyte Shards', groups: [{ items: copies('Zenyte shard', 'Zenyte_shard.png?8abb8', 2) }] },
+    16: { name: 'Unsired', groups: [{ items: copies('Unsired', 'Unsired.png?4a467', 3) }] },
     17: { name: 'Burning Claws', groups: [{ items: copies('Burning claw', 'Burning_claw.png?758f6', 2) }] },
     20: { name: 'Zulrah Uniques', groups: [{ items: [
       item('Tanzanite fang', 'Tanzanite_fang.png?57bdc'),
